@@ -27,5 +27,5 @@ Our association focuses on areas such as **cybersecurity, CTF competitions, netw
 
 Through technical sharing sessions, project-based learning, competition training, and knowledge documentation, we continuously improve members’ skills while building a structured and sustainable knowledge system. This knowledge base serves as a central platform for preserving technical experience and supporting collaborative learning within the association.
 
-**NovaSec** represents more than a name — it reflects our shared vision of exploration, security awareness, and long-term technical growth.
+**Sec** represents more than a name — it reflects our shared vision of exploration, security awareness, and long-term technical growth.
 We welcome all students who are passionate about technology to join us and explore the world of cybersecurity together.
