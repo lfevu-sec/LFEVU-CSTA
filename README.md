@@ -3,7 +3,7 @@
 
 ## 关于我们
 
-**LFEVU-CSTA-NovaSec**
+**LFEVU-CSTA-Sec**
 （漯河食品工程职业大学网络空间安全技术协会）
 *Cybersecurity Technology Association · NovaSec*
 
@@ -13,12 +13,12 @@ LFEVU-CSTA-NovaSec 是一个以**网络空间安全技术**为核心的学生技
 
 我们通过技术分享、项目实践、竞赛训练与文档沉淀，不断提升成员的专业能力，并逐步构建结构化、可持续传承的技术知识体系。本知识库正是协会技术积累与经验沉淀的重要载体，为成员的学习、研究与协作提供支持。
 
-**NovaSec** 不仅是一个名称，更代表我们对技术探索、安全守护与持续成长的共同追求。
+**Sec** 不仅是一个名称，更代表我们对技术探索、安全守护与持续成长的共同追求。
 欢迎每一位热爱技术、勇于探索的同学加入我们，一起在网络空间中学习、实践与创造。
 
 ------
 
-**LFEVU-CSTA-NovaSec**
+**LFEVU-CSTA-Sec**
 (Cybersecurity Technology Association of Luohe Food Engineering Vocational University)
 
 LFEVU-CSTA-NovaSec is a student-led technical organization dedicated to **cybersecurity and network technologies**. We aim to build a professional community that integrates **learning, hands-on practice, competitions, and technical exchange**.
